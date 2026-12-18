@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box;
+    margin: o;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #4f46e5 , #0d9488);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 16px;
+    color: aquamarine;
+}
+
+.app-container {
+    background-color: #ffffff;
+    width: 100%;
+    border-radius: 12px;
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+
+}
+
+.app-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f1f5f9;
+
+}
+
+.app-header h1{
+    font-size: 24px;
+    color: #1e1b4b;
+}
+
+#task-counter {
+    font-size: 13px;
+    stroke-color: 64748b;
+    font-weight: 600;
+
+}
+
+.input-group {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+
+}
+
